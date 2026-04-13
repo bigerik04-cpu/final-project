@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Life Super App - Dining</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Shared nav -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Campus Life Super App</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+          <li class="nav-item"><a class="nav-link active" href="dining.html">Dining</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <section class="text-center mb-5">
+      <h1 class="fw-bold">Dining Options</h1>
+      <p class="lead">Find popular campus meals and quick dining info.</p>
+    </section>
+
+    <!-- Dining cards -->
+    <section class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100">
+          <div class="placeholder-img">Food Image</div>
+          <div class="card-body">
+            <h3 class="card-title">Main Dining Hall</h3>
+            <p class="card-text">Breakfast, lunch, and dinner served daily.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <div class="placeholder-img">Food Image</div>
+          <div class="card-body">
+            <h3 class="card-title">Campus Grill</h3>
+            <p class="card-text">Burgers, sandwiches, fries, and drinks.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <div class="placeholder-img">Food Image</div>
+          <div class="card-body">
+            <h3 class="card-title">Coffee Corner</h3>
+            <p class="card-text">Coffee, pastries, and grab-and-go snacks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JavaScript interaction -->
+    <section class="mt-5">
+      <div class="card p-4">
+        <h2>Dining Hall Hours</h2>
+        <button id="toggle-hours-btn" class="btn btn-outline-success mb-3">
+          Show / Hide Hours
+        </button>
+        <ul id="hours-list" class="d-none">
+          <li>Breakfast: 7:00 AM - 10:00 AM</li>
+          <li>Lunch: 11:00 AM - 2:00 PM</li>
+          <li>Dinner: 5:00 PM - 8:00 PM</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Placeholder map/API section -->
+    <section class="mt-5">
+      <div class="card p-4">
+        <h2>Dining Map / API Placeholder</h2>
+        <p>
+          A future version of this page could connect to a campus map API or
+          live menu API.
+        </p>
+        <div class="placeholder-map">Map / API Content Placeholder</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <p class="mb-0">Campus Life Super App MVP | Dining Page</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
