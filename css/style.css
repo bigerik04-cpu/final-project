@@ -1,0 +1,57 @@
+/* General page styles */
+body {
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+
+/* Hero section on home page */
+.hero-section {
+  min-height: 55vh;
+  background: linear-gradient(135deg, #4b2e83, #7f5ab6);
+}
+
+/* Card hover effect */
+.feature-card,
+.card {
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.feature-card:hover,
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* Placeholder blocks for visuals */
+.placeholder-img {
+  height: 180px;
+  background-color: #d9d9d9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  font-weight: bold;
+}
+
+.placeholder-map {
+  height: 220px;
+  background-color: #cfcfcf;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* API output box */
+.api-box {
+  min-height: 90px;
+  border: 2px dashed #999;
+  padding: 15px;
+  background-color: #fff;
+}
+
+/* Hidden utility for dining hours */
+.d-none {
+  display: none !important;
+}
